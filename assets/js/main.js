@@ -4,10 +4,10 @@
 
   /* ---------- 美味實拍：35 張（對應 assets/photos/photos.json） ---------- */
   var GALLERY = [
-    { file: 'assets/photos/shrimp.jpg', thumb: 'assets/photos/shrimp-thumb.jpg', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
+    { file: 'assets/photos/shrimp.webp', thumb: 'assets/photos/shrimp-thumb.webp', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-egg.webp', thumb: 'assets/photos/pork-egg-thumb.webp', name: '鮮肉雞蛋', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/surf-turf-beef.webp', thumb: 'assets/photos/surf-turf-beef-thumb.webp', name: '海陸雙享（牛五花＋大蝦）', popular: true, category: '招牌腸粉', w: 720, h: 480 },
-    { file: 'assets/photos/garlic-chicken.jpg', thumb: 'assets/photos/garlic-chicken-thumb.jpg', name: '台式蒜香嫩雞', popular: true, category: '招牌腸粉', w: 720, h: 480 },
+    { file: 'assets/photos/garlic-chicken.webp', thumb: 'assets/photos/garlic-chicken-thumb.webp', name: '台式蒜香嫩雞', popular: true, category: '招牌腸粉', w: 720, h: 526 },
     { file: 'assets/photos/beef.webp', thumb: 'assets/photos/beef-thumb.webp', name: '嚴選鮮嫩牛五花', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-collar.webp', thumb: 'assets/photos/pork-collar-thumb.webp', name: '嚴選霜降梅花豬', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/veggie-egg.webp', thumb: 'assets/photos/veggie-egg-thumb.webp', name: '田園時蔬滑蛋（無肉）', popular: false, category: '招牌腸粉', w: 720, h: 480 },
@@ -18,7 +18,7 @@
     { file: 'assets/photos/surf-turf-pork.webp', thumb: 'assets/photos/surf-turf-pork-thumb.webp', name: '海陸雙享（梅花豬＋大蝦）', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/loofah-chicken.webp', thumb: 'assets/photos/loofah-chicken-thumb.webp', name: '絲瓜嫩雞', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/shrimp-burst.webp', thumb: 'assets/photos/shrimp-burst-thumb.webp', name: '痛風蝦爆', popular: false, category: '招牌腸粉', w: 720, h: 480 },
-    { file: 'assets/photos/beef-max.jpg', thumb: 'assets/photos/beef-max-thumb.jpg', name: '爆量超牛', popular: false, category: '招牌腸粉', w: 720, h: 480 },
+    { file: 'assets/photos/beef-max.webp', thumb: 'assets/photos/beef-max-thumb.webp', name: '爆量超牛', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/braised-pork-rice.webp', thumb: 'assets/photos/braised-pork-rice-thumb.webp', name: '銷魂古早味滷肉飯', popular: false, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/braised-egg.webp', thumb: 'assets/photos/braised-egg-thumb.webp', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 540 },
     { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 480 },
