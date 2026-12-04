@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  /* ---------- 美味實拍：26 張（對應 assets/photos/photos.json） ---------- */
+  /* ---------- 美味實拍：27 張（對應 assets/photos/photos.json） ---------- */
   var GALLERY = [
     { file: 'assets/photos/shrimp.jpg', thumb: 'assets/photos/shrimp-thumb.jpg', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-egg.jpg', thumb: 'assets/photos/pork-egg-thumb.jpg', name: '鮮肉雞蛋', popular: true, category: '招牌腸粉', w: 720, h: 480 },
@@ -22,7 +22,8 @@
     { file: 'assets/photos/braised-pork-rice.jpg', thumb: 'assets/photos/braised-pork-rice-thumb.jpg', name: '銷魂古早味滷肉飯', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/braised-egg.jpg', thumb: 'assets/photos/braised-egg-thumb.jpg', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 576 },
     { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 720 },
-    { file: 'assets/photos/kimchi.jpg', thumb: 'assets/photos/kimchi-thumb.jpg', name: '爆汁爽脆韓式泡菜', popular: false, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/black-fungus.webp', thumb: 'assets/photos/black-fungus-thumb.webp', name: '蒜香醋溜黑木耳', popular: false, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/kimchi.webp', thumb: 'assets/photos/kimchi-thumb.webp', name: '爆汁爽脆韓式泡菜', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/duck-blood.webp', thumb: 'assets/photos/duck-blood-thumb.webp', name: '川香麻辣鴨血', popular: true, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/smoked-claw.webp', thumb: 'assets/photos/smoked-claw-thumb.webp', name: '煙燻去骨鳳爪', popular: true, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/pork-ear.webp', thumb: 'assets/photos/pork-ear-thumb.webp', name: '薄切香滷豬耳絲', popular: false, category: '小菜與湯品', w: 720, h: 720 },
