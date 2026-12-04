@@ -220,8 +220,9 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
 
 /* ---------- 石磨現磨（黑底情境照） ---------- */
 .stone { background: var(--black); color: var(--cream); padding: clamp(48px, 6vw, 80px) 0; border-top: 1px solid #2E2923; }
-.stone-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
-.stone-media img { width: min(100%, 320px); margin: 0 auto; aspect-ratio: 909 / 1400; object-fit: cover; border-radius: var(--radius); }
+.stone-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.stone-media picture { display: block; }
+.stone-media img { width: min(100%, 440px); height: auto; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 16px 28px rgba(0, 0, 0, .45)); }
 .stone-copy .eyebrow { margin-bottom: 12px; }
 .stone-title { font-family: var(--serif); font-weight: 700; font-size: clamp(1.8rem, 3.4vw, 2.6rem); letter-spacing: .08em; }
 .stone-title::after { content: ""; display: block; width: 44px; height: 1px; background: var(--gold); margin-top: 16px; }
@@ -504,7 +505,7 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
   .bowl-price .num { font-size: 1.2rem; }
 
   .stone-grid { grid-template-columns: 1fr; }
-  .stone-media img { width: min(64%, 240px); }
+  .stone-media img { width: min(78%, 320px); }
   .stone-copy { text-align: center; }
   .stone-title::after { margin-left: auto; margin-right: auto; }
   .stone-text { margin-left: auto; margin-right: auto; }
