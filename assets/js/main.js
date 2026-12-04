@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  /* ---------- 美味實拍：27 張（對應 assets/photos/photos.json） ---------- */
+  /* ---------- 美味實拍：35 張（對應 assets/photos/photos.json） ---------- */
   var GALLERY = [
     { file: 'assets/photos/shrimp.jpg', thumb: 'assets/photos/shrimp-thumb.jpg', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-egg.jpg', thumb: 'assets/photos/pork-egg-thumb.jpg', name: '鮮肉雞蛋', popular: true, category: '招牌腸粉', w: 720, h: 480 },
@@ -20,17 +20,25 @@
     { file: 'assets/photos/shrimp-burst.jpg', thumb: 'assets/photos/shrimp-burst-thumb.jpg', name: '痛風蝦爆', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/beef-max.jpg', thumb: 'assets/photos/beef-max-thumb.jpg', name: '爆量超牛', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/braised-pork-rice.jpg', thumb: 'assets/photos/braised-pork-rice-thumb.jpg', name: '銷魂古早味滷肉飯', popular: false, category: '小菜與湯品', w: 720, h: 720 },
-    { file: 'assets/photos/braised-egg.jpg', thumb: 'assets/photos/braised-egg-thumb.jpg', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 576 },
-    { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 576 },
+    { file: 'assets/photos/braised-egg.webp', thumb: 'assets/photos/braised-egg-thumb.webp', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 540 },
+    { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/black-fungus.webp', thumb: 'assets/photos/black-fungus-thumb.webp', name: '蒜香醋溜黑木耳', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/kimchi.webp', thumb: 'assets/photos/kimchi-thumb.webp', name: '爆汁爽脆韓式泡菜', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/duck-blood.webp', thumb: 'assets/photos/duck-blood-thumb.webp', name: '川香麻辣鴨血', popular: true, category: '小菜與湯品', w: 720, h: 720 },
-    { file: 'assets/photos/smoked-claw.webp', thumb: 'assets/photos/smoked-claw-thumb.webp', name: '煙燻去骨鳳爪', popular: true, category: '小菜與湯品', w: 720, h: 480 },
+    { file: 'assets/photos/smoked-claw.webp', thumb: 'assets/photos/smoked-claw-thumb.webp', name: '煙燻去骨鳳爪', popular: true, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/pork-ear.webp', thumb: 'assets/photos/pork-ear-thumb.webp', name: '薄切香滷豬耳絲', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/fishball-soup.jpg', thumb: 'assets/photos/fishball-soup-thumb.jpg', name: '鮮味魚丸湯', popular: true, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/meatball-soup.jpg', thumb: 'assets/photos/meatball-soup-thumb.jpg', name: '醇香貢丸湯', popular: false, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/garlic-chili-sauce.webp', thumb: 'assets/photos/garlic-chili-sauce-thumb.webp', name: '秘製香蒜辣椒醬', popular: true, category: '秘製醬料', w: 720, h: 480 },
-    { file: 'assets/photos/chili-oil.webp', thumb: 'assets/photos/chili-oil-thumb.webp', name: '川味油潑辣子', popular: true, category: '秘製醬料', w: 720, h: 480 }
+    { file: 'assets/photos/chili-oil.webp', thumb: 'assets/photos/chili-oil-thumb.webp', name: '川味油潑辣子', popular: true, category: '秘製醬料', w: 720, h: 480 },
+    { file: 'assets/photos/soy-milk.webp', thumb: 'assets/photos/soy-milk-thumb.webp', name: '無糖研磨豆漿', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/soy-milk-sweet.webp', thumb: 'assets/photos/soy-milk-sweet-thumb.webp', name: '微甜研磨豆漿', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/mineral-water.webp', thumb: 'assets/photos/mineral-water-thumb.webp', name: '礦泉水', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/cola.webp', thumb: 'assets/photos/cola-thumb.webp', name: '可口可樂', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/perl-tea.webp', thumb: 'assets/photos/perl-tea-thumb.webp', name: '波爾茶', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/apple-soda.webp', thumb: 'assets/photos/apple-soda-thumb.webp', name: '蘋果西打', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/oolong-tea.webp', thumb: 'assets/photos/oolong-tea-thumb.webp', name: '青心烏龍茶', popular: false, category: '飲料', w: 720, h: 720 },
+    { file: 'assets/photos/black-tea.webp', thumb: 'assets/photos/black-tea-thumb.webp', name: '英式紅茶', popular: false, category: '飲料', w: 720, h: 720 }
   ];
 
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
