@@ -21,7 +21,7 @@
     { file: 'assets/photos/beef-max.jpg', thumb: 'assets/photos/beef-max-thumb.jpg', name: '爆量超牛', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/braised-pork-rice.jpg', thumb: 'assets/photos/braised-pork-rice-thumb.jpg', name: '銷魂古早味滷肉飯', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/braised-egg.jpg', thumb: 'assets/photos/braised-egg-thumb.jpg', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 576 },
-    { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 576 },
     { file: 'assets/photos/black-fungus.webp', thumb: 'assets/photos/black-fungus-thumb.webp', name: '蒜香醋溜黑木耳', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/kimchi.webp', thumb: 'assets/photos/kimchi-thumb.webp', name: '爆汁爽脆韓式泡菜', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/duck-blood.webp', thumb: 'assets/photos/duck-blood-thumb.webp', name: '川香麻辣鴨血', popular: true, category: '小菜與湯品', w: 720, h: 720 },
