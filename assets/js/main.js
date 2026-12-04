@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  /* ---------- 美味實拍：35 張（對應 assets/photos/photos.json） ---------- */
+  /* ---------- 美味實拍：38 張（對應 assets/photos/photos.json） ---------- */
   var GALLERY = [
     { file: 'assets/photos/shrimp.webp', thumb: 'assets/photos/shrimp-thumb.webp', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-egg.webp', thumb: 'assets/photos/pork-egg-thumb.webp', name: '鮮肉雞蛋', popular: true, category: '招牌腸粉', w: 720, h: 480 },
@@ -20,6 +20,9 @@
     { file: 'assets/photos/shrimp-burst.webp', thumb: 'assets/photos/shrimp-burst-thumb.webp', name: '痛風蝦爆', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/beef-max.webp', thumb: 'assets/photos/beef-max-thumb.webp', name: '爆量超牛', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/braised-pork-rice.webp', thumb: 'assets/photos/braised-pork-rice-thumb.webp', name: '銷魂古早味滷肉飯', popular: false, category: '小菜與湯品', w: 720, h: 480 },
+    { file: 'assets/photos/mala-liangpi.webp', thumb: 'assets/photos/mala-liangpi-thumb.webp', name: '川香麻辣涼皮', popular: true, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/sesame-liangpi.webp', thumb: 'assets/photos/sesame-liangpi-thumb.webp', name: '香濃麻醬涼皮', popular: true, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/rice-combo.webp', thumb: 'assets/photos/rice-combo-thumb.webp', name: '銷魂滷肉飯獨享餐', popular: true, category: '小菜與湯品', w: 720, h: 393 },
     { file: 'assets/photos/braised-egg.webp', thumb: 'assets/photos/braised-egg-thumb.webp', name: '老滷蛋', popular: true, category: '小菜與湯品', w: 720, h: 540 },
     { file: 'assets/photos/napa-cabbage.webp', thumb: 'assets/photos/napa-cabbage-thumb.webp', name: '古早味白菜滷', popular: true, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/black-fungus.webp', thumb: 'assets/photos/black-fungus-thumb.webp', name: '蒜香醋溜黑木耳', popular: false, category: '小菜與湯品', w: 720, h: 720 },
