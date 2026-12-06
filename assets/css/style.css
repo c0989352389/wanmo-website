@@ -318,13 +318,18 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
 .row-subline { flex-basis: 100%; display: flex; align-items: center; gap: 12px; padding: 2px 0 0 1.2em; color: var(--muted); font-size: .9rem; }
 .row-subline .price { font-size: 1.05rem; }
 
-.addon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 16px; }
+.addon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-top: 16px; }
 .addon-grid li {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
-  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 14px;
+  display: flex; align-items: center; gap: 12px;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 14px 8px 8px;
 }
-.addon-name { font-weight: 500; letter-spacing: .03em; white-space: nowrap; }
-.addon-price { font-weight: 700; color: var(--brown); text-align: right; }
+/* 無實拍的加料：與 .row-thumb 同尺寸的空白佔位，保持整齊 */
+.addon-ph {
+  flex: none; width: 64px; height: 44px; border-radius: 6px;
+  background: var(--cream-2); pointer-events: none;
+}
+.addon-name { flex: 1 1 auto; min-width: 0; font-weight: 500; letter-spacing: .03em; white-space: nowrap; }
+.addon-price { flex: none; margin-left: auto; font-weight: 700; color: var(--brown); text-align: right; }
 
 .noscript-note { margin-top: 16px; text-align: center; color: var(--muted); font-size: .9rem; }
 
@@ -529,6 +534,8 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
   .feat-body .price { font-size: 1.3rem; }
   .row-thumb { width: 56px; height: 40px; }
   .row-thumb--contain { width: 60px; height: 40px; }
+  .addon-grid { grid-template-columns: 1fr; gap: 8px; }
+  .addon-ph { width: 56px; height: 40px; }
   .row-name { font-size: .95rem; }
   .price { font-size: 1.12rem; }
 
