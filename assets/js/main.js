@@ -28,7 +28,7 @@
     { file: 'assets/photos/black-fungus.webp', thumb: 'assets/photos/black-fungus-thumb.webp', name: '蒜香醋溜黑木耳', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/kimchi.webp', thumb: 'assets/photos/kimchi-thumb.webp', name: '爆汁爽脆韓式泡菜', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/duck-blood.webp', thumb: 'assets/photos/duck-blood-thumb.webp', name: '川香麻辣鴨血', popular: true, category: '小菜與湯品', w: 720, h: 720 },
-    { file: 'assets/photos/smoked-claw.webp', thumb: 'assets/photos/smoked-claw-thumb.webp', name: '煙燻去骨鳳爪', popular: true, category: '小菜與湯品', w: 720, h: 720 },
+    { file: 'assets/photos/smoked-claw.webp', thumb: 'assets/photos/smoked-claw-thumb.webp', name: '煙燻去骨鳳爪', popular: true, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/pork-ear.webp', thumb: 'assets/photos/pork-ear-thumb.webp', name: '薄切香滷豬耳絲', popular: false, category: '小菜與湯品', w: 720, h: 720 },
     { file: 'assets/photos/fishball-soup.webp', thumb: 'assets/photos/fishball-soup-thumb.webp', name: '鮮味魚丸湯', popular: true, category: '小菜與湯品', w: 720, h: 480 },
     { file: 'assets/photos/meatball-soup.webp', thumb: 'assets/photos/meatball-soup-thumb.webp', name: '醇香貢丸湯', popular: false, category: '小菜與湯品', w: 720, h: 480 },
