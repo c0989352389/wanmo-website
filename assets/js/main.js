@@ -7,7 +7,7 @@
     { file: 'assets/photos/shrimp.webp', thumb: 'assets/photos/shrimp-thumb.webp', name: '職人手剝脆彈大蝦', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-egg.webp', thumb: 'assets/photos/pork-egg-thumb.webp', name: '鮮肉雞蛋', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/surf-turf-beef.webp', thumb: 'assets/photos/surf-turf-beef-thumb.webp', name: '海陸雙享（牛五花＋大蝦）', popular: true, category: '招牌腸粉', w: 720, h: 480 },
-    { file: 'assets/photos/garlic-chicken.webp', thumb: 'assets/photos/garlic-chicken-thumb.webp', name: '台式蒜香嫩雞', popular: true, category: '招牌腸粉', w: 720, h: 526 },
+    { file: 'assets/photos/garlic-chicken.webp', thumb: 'assets/photos/garlic-chicken-thumb.webp', name: '台式蒜香嫩雞', popular: true, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/beef.webp', thumb: 'assets/photos/beef-thumb.webp', name: '嚴選鮮嫩牛五花', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/pork-collar.webp', thumb: 'assets/photos/pork-collar-thumb.webp', name: '嚴選霜降梅花豬', popular: false, category: '招牌腸粉', w: 720, h: 480 },
     { file: 'assets/photos/veggie-egg.webp', thumb: 'assets/photos/veggie-egg-thumb.webp', name: '田園時蔬滑蛋（無肉）', popular: false, category: '招牌腸粉', w: 720, h: 480 },
