@@ -83,7 +83,6 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
   content: ""; display: block; width: 44px; height: 1px; background: var(--wood); margin: 16px auto 0;
 }
 .section-lead { margin-top: 16px; font-size: 1.02rem; letter-spacing: .04em; }
-.section-note { margin-top: 6px; color: var(--muted); font-size: .86rem; letter-spacing: .03em; }
 
 /* ---------- Buttons ---------- */
 .btn {
