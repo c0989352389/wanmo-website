@@ -575,3 +575,29 @@ section[id], [id^="store-"] { scroll-margin-top: var(--header-h); }
   .header-line { display: none; }
   .hero-actions .btn { font-size: .92rem; }
 }
+
+/* CLOSURE-NOTICE-1208 START */
+.closure-notice {
+  background: var(--cream); color: var(--ink); font-family: var(--sans);
+  border-top: 4px solid var(--gold); border-bottom: 1px solid var(--line);
+  padding: clamp(20px, 3vw, 32px) 0;
+}
+.closure-notice .closure-notice-title {
+  font-family: var(--serif); font-weight: 700; font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  letter-spacing: .08em; line-height: 1.3; margin-bottom: 14px;
+}
+.closure-notice .closure-notice-list {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+}
+.closure-notice .closure-notice-item {
+  background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+  border-radius: var(--radius-sm); padding: 12px 16px; min-width: 0;
+}
+.closure-notice .closure-notice-store { display: block; font-weight: 700; letter-spacing: .06em; color: var(--black); }
+.closure-notice .closure-notice-dates { display: block; font-size: 1.02rem; overflow-wrap: anywhere; }
+.closure-notice .closure-notice-key { margin-top: 16px; font-weight: 700; font-size: 1.05rem; color: var(--black); }
+.closure-notice .closure-notice-note { margin-top: 6px; color: var(--muted); font-size: .95rem; }
+@media (max-width: 767px) {
+  .closure-notice .closure-notice-list { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+/* CLOSURE-NOTICE-1208 END */
